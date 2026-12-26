@@ -2,6 +2,10 @@
 
 JavaScript/CommonJS API built with Express, PostgreSQL, Prisma 7, Redis, and BullMQ. This repository contains the backend only. The existing routes and PostgreSQL schema are retained.
 
+## Contents
+
+[Features](#features) | [Requirements](#requirements) | [Local setup](#local-setup-powershell) | [API](#api-documentation-and-usage) | [Testing](#testing-and-database-safety) | [Docker](#docker-api-optional) | [Operations](#operations-and-limitations)
+
 ## Features
 
 - JWT authentication, bcrypt password hashing, owner-only link management, and an ADMIN API.
