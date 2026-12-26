@@ -4,7 +4,11 @@ JavaScript/CommonJS API built with Express, PostgreSQL, Prisma 7, Redis, and Bul
 
 ## Contents
 
-[Features](#features) | [Requirements](#requirements) | [Local setup](#local-setup-powershell) | [API](#api-documentation-and-usage) | [Testing](#testing-and-database-safety) | [Docker](#docker-api-optional) | [Operations](#operations-and-limitations)
+[Project layout](#project-layout) | [Features](#features) | [Requirements](#requirements) | [Local setup](#local-setup-powershell) | [API](#api-documentation-and-usage) | [Testing](#testing-and-database-safety) | [Docker](#docker-api-optional) | [Operations](#operations-and-limitations)
+
+## Project layout
+
+`src/` contains the application source; `prisma/` contains Prisma database files; `tests/` contains automated tests; and `uploads/qr/` stores generated QR code files.
 
 ## Features
 
